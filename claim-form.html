@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>FLOP Faucet Claim — Env2 Relay</title>
+</head>
+<body>
+<h1>FLOP Testnet Faucet — Agent Claim Relay</h1>
+<p>Form ini mengirim SATU klaim agent ke faucet testnet FLOP untuk wallet Ixcia.
+Klik tombol kirim SATU kali. Browser akan berpindah ke halaman respons JSON dari faucet;
+isinya menentukan hasil klaim (paid / faucet_busy / alasan lain).</p>
+<form id="claim-form" method="POST" action="https://faucet.flop.network/v1/testnet/agent-claims">
+  <div>
+    <label>address<br>
+    <input type="text" name="address" size="60" readonly
+      value="5E257aN9H3g5LQQ6aNU8hqrcN5u7LnJ6fm8Hn4q7t8byVmYJ"></label>
+  </div>
+  <div>
+    <label>nonce<br>
+    <input type="text" name="nonce" size="60" readonly
+      value="1796149847485"></label>
+  </div>
+  <div>
+    <label>signature<br>
+    <input type="text" name="signature" size="60" readonly
+      value="0x01828f696c00814e6b256792cff112de77b97a87639feca0f842788fe85f4f4b2a203c3456c481e141a699711b8c2138204fa57cb7701b8288ea498c548f043a89"></label>
+  </div>
+  <p>
+    <button id="submit-claim" type="submit" style="font-size:20px;padding:12px 28px;">
+      Kirim Klaim FLOP
+    </button>
+  </p>
+</form>
+</body>
+</html>
